@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://graceswipe.github.io/sitemap.xml
